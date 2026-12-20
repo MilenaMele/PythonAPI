@@ -41,7 +41,7 @@ def test_macd_d_un_prix_constant():
     assert macd(PRIX_CONSTANT).abs().max().max() == pytest.approx(0, abs=1e-9)
 
 
-# b) Le jeu de référence de l'énoncé, à 0,01 près
+# b) Le jeu de référence 
 
 def test_jeu_de_reference():
     prix = pd.Series([100 + 10 * math.sin(i / 5) + i / 10 for i in range(100)])
