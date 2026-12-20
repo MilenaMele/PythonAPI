@@ -1,4 +1,5 @@
-"""Tests des indicateurs (partie B) : pytest test_indicateurs.py"""
+"""Partie B
+Tests des indicateurs : pytest test_indicateurs.py"""
 import math
 
 import pandas as pd
